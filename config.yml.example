@@ -1,0 +1,11 @@
+# TodoPrinter Configuration File
+# Copy this file to ~/.config/todo_printer/config.yml and customize as needed
+
+printer:
+  # Default printer device
+  # Can be a CUPS printer name or a device path (e.g., /dev/cu.usbserial-1234)
+  default_device: POS80_Series_POS80_Printer_USB
+  
+  # Fallback pattern for finding USB serial devices
+  # Used when the default_device is not found
+  fallback_pattern: /dev/cu.usbserial*
